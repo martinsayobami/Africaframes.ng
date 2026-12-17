@@ -1,0 +1,27 @@
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url("assets/images/hero.jpg") center/cover no-repeat;
+    padding: 100px 20px;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+body {
+    background-color: #f4f4f0;
+}
+
+.navbar-brand img {
+    filter: drop-shadow(1px 1px 2px #000);
+}
+
+.btn-warning {
+    background-color: #C9A24D;
+    border: none;
+    color: #1C1C1C;
+}
+
+.btn-warning:hover {
+    background-color: #b08c3c;
+}
